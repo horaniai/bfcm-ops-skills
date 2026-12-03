@@ -128,6 +128,14 @@ bfcm-ops-skills/
         └── SKILL.md
 ```
 
+## Stack-friendly SaaS deals (editorial)
+
+Vendor-verified yearly promos that pair with BFCM ops planning. Not affiliated with this skill pack.
+
+| Vendor | Code | Offer | Terms |
+| --- | --- | --- | --- |
+| [Taskade · yearly plans](https://www.taskade.com/pricing) | `CYBER` | 30% off the first invoice on yearly plans | New subscribers only. Yearly plans qualify. Max monthly also meets the $70 minimum. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. Ends December 31, 2026. Type CYBER on the payment page. |
+
 ## License
 
 MIT
